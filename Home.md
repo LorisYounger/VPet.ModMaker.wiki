@@ -1,1 +1,1 @@
-[简体中文页面](https://github.com/LorisYounger/VPet.ModMaker/wiki/%E5%88%9B%E5%BB%BA%E6%96%B0%E6%A8%A1%E7%BB%84)
+[简体中文页面](https://github.com/LorisYounger/VPet.ModMaker/wiki/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E4%B8%BB%E9%A1%B5%E9%9D%A2)
